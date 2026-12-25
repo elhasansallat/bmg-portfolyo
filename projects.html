@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elhasan Sallat | Projelerim</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">ES</a>
+
+        <ul class="nav-list">
+          <li>
+            <a href="index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+          </li>
+          <li>
+            <a href="about.html" data-tr="Hakkımda" data-en="About">Hakkımda</a>
+          </li>
+          <li>
+            <a class="active" href="projects.html" data-tr="Projelerim" data-en="Projects">
+              Projelerim
+            </a>
+          </li>
+          <li>
+            <a href="contact.html" data-tr="İletişim" data-en="Contact">İletişim</a>
+          </li>
+        </ul>
+
+        <div class="nav-buttons">
+          <button id="languageButton" class="small-button" type="button">EN</button>
+          <button id="themeButton" class="small-button" type="button">☾</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="projects-heading container">
+        <p data-tr="Çalışmalarım" data-en="My Work">Çalışmalarım</p>
+        <h1 data-tr="Projelerim" data-en="My Projects">Projelerim</h1>
+        <span
+          data-tr="Web teknolojileri öğrenirken geliştirdiğim örnek proje tasarımları."
+          data-en="Sample project designs that I developed while learning web technologies."
+        >
+          Web teknolojileri öğrenirken geliştirdiğim örnek proje tasarımları.
+        </span>
+      </section>
+
+      <section class="filter-area container">
+        <button
+          class="filter-button active"
+          type="button"
+          data-filter="all"
+          data-tr="Tümü"
+          data-en="All"
+        >
+          Tümü
+        </button>
+
+        <button
+          class="filter-button"
+          type="button"
+          data-filter="web"
+          data-tr="Web Tasarım"
+          data-en="Web Design"
+        >
+          Web Tasarım
+        </button>
+
+        <button
+          class="filter-button"
+          type="button"
+          data-filter="javascript"
+          data-tr="JavaScript"
+          data-en="JavaScript"
+        >
+          JavaScript
+        </button>
+      </section>
+
+      <section class="project-grid container">
+        <article class="project-card" data-category="web" id="portfolio">
+          <div class="project-visual portfolio-visual">
+            <span>🌐</span>
+          </div>
+
+          <div class="project-content">
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+
+            <h2 data-tr="Kişisel Portfolyo Sitesi" data-en="Personal Portfolio Website">
+              Kişisel Portfolyo Sitesi
+            </h2>
+
+            <p
+              data-tr="Kendimi, eğitim bilgilerimi ve çalışmalarımı tanıttığım çok sayfalı kişisel web sitesi. Türkçe-İngilizce dil desteği ve karanlık mod içerir."
+              data-en="A multi-page personal website where I introduce myself, my education and my work. It includes Turkish-English language support and dark mode."
+            >
+              Kendimi, eğitim bilgilerimi ve çalışmalarımı tanıttığım çok sayfalı kişisel web
+              sitesi. Türkçe-İngilizce dil desteği ve karanlık mod içerir.
+            </p>
+
+            <a class="project-link" href="index.html" data-tr="Siteye Git" data-en="Visit Website">
+              Siteye Git
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="web" id="note-tracker">
+          <div class="project-visual note-visual">
+            <span>📝</span>
+          </div>
+
+          <div class="project-content">
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+
+            <h2 data-tr="Öğrenci Not Takip Arayüzü" data-en="Student Grade Tracker Interface">
+              Öğrenci Not Takip Arayüzü
+            </h2>
+
+            <p
+              data-tr="Öğrencilerin ders notlarını düzenli biçimde görüntülemesi için tasarlanmış modern ve kullanıcı dostu bir arayüz tasarımı."
+              data-en="A modern and user-friendly interface designed for students to view and organize their course grades."
+            >
+              Öğrencilerin ders notlarını düzenli biçimde görüntülemesi için tasarlanmış modern ve
+              kullanıcı dostu bir arayüz tasarımı.
+            </p>
+
+            <a class="project-link" href="#note-tracker" data-tr="Projeyi İncele" data-en="View Project">
+              Projeyi İncele
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="javascript" id="study-planner">
+          <div class="project-visual planner-visual">
+            <span>📅</span>
+          </div>
+
+          <div class="project-content">
+            <div class="project-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+
+            <h2 data-tr="Çalışma Programı Oluşturucu" data-en="Study Schedule Creator">
+              Çalışma Programı Oluşturucu
+            </h2>
+
+            <p
+              data-tr="Öğrencilerin derslerini, çalışma saatlerini ve günlük hedeflerini planlamasına yardımcı olan etkileşimli bir arayüz fikri."
+              data-en="An interactive interface idea that helps students plan their courses, study hours and daily goals."
+            >
+              Öğrencilerin derslerini, çalışma saatlerini ve günlük hedeflerini planlamasına
+              yardımcı olan etkileşimli bir arayüz fikri.
+            </p>
+
+            <a class="project-link" href="#study-planner" data-tr="Projeyi İncele" data-en="View Project">
+              Projeyi İncele
+            </a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Elhasan Sallat | BMG Web Sitesi Ödevi</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

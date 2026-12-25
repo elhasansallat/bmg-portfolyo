@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elhasan Sallat | İletişim</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">ES</a>
+
+        <ul class="nav-list">
+          <li>
+            <a href="index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a>
+          </li>
+          <li>
+            <a href="about.html" data-tr="Hakkımda" data-en="About">Hakkımda</a>
+          </li>
+          <li>
+            <a href="projects.html" data-tr="Projelerim" data-en="Projects">
+              Projelerim
+            </a>
+          </li>
+          <li>
+            <a class="active" href="contact.html" data-tr="İletişim" data-en="Contact">
+              İletişim
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-buttons">
+          <button id="languageButton" class="small-button" type="button">EN</button>
+          <button id="themeButton" class="small-button" type="button">☾</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact-heading container">
+        <p data-tr="Benimle İletişime Geçin" data-en="Get in Touch">Benimle İletişime Geçin</p>
+        <h1 data-tr="İletişim" data-en="Contact">İletişim</h1>
+        <span
+          data-tr="Sorularınız, önerileriniz veya iş birliği fikirleriniz için mesaj gönderebilirsiniz."
+          data-en="You can send a message for questions, suggestions or collaboration ideas."
+        >
+          Sorularınız, önerileriniz veya iş birliği fikirleriniz için mesaj gönderebilirsiniz.
+        </span>
+      </section>
+
+      <section class="contact-layout container">
+        <article class="contact-details-card">
+          <h2 data-tr="İletişim Bilgileri" data-en="Contact Information">
+            İletişim Bilgileri
+          </h2>
+
+          <div class="contact-detail">
+            <span>✉️</span>
+            <div>
+              <h3 data-tr="E-posta" data-en="Email">E-posta</h3>
+              <p>260205011064@student.batman.edu.tr</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span>🎓</span>
+            <div>
+              <h3 data-tr="Üniversite" data-en="University">Üniversite</h3>
+              <p
+                data-tr="Batman Üniversitesi"
+                data-en="Batman University"
+              >
+                Batman Üniversitesi
+              </p>
+            </div>
+          </div>
+
+          <p
+            class="contact-note"
+            data-tr="Formu doldurarak benimle doğrudan iletişime geçebilirsiniz."
+            data-en="You can contact me directly by completing the form."
+          >
+            Formu doldurarak benimle doğrudan iletişime geçebilirsiniz.
+          </p>
+        </article>
+
+        <article class="form-card">
+          <h2 data-tr="Mesaj Gönder" data-en="Send a Message">Mesaj Gönder</h2>
+
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name" data-tr="Ad Soyad" data-en="Full Name">Ad Soyad</label>
+              <input
+                id="name"
+                type="text"
+                data-placeholder-tr="Adınızı yazın"
+                data-placeholder-en="Enter your full name"
+                placeholder="Adınızı yazın"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email" data-tr="E-posta Adresi" data-en="Email Address">
+                E-posta Adresi
+              </label>
+              <input
+                id="email"
+                type="email"
+                data-placeholder-tr="ornek@email.com"
+                data-placeholder-en="example@email.com"
+                placeholder="ornek@email.com"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="subject" data-tr="Konu" data-en="Subject">Konu</label>
+              <input
+                id="subject"
+                type="text"
+                data-placeholder-tr="Mesajınızın konusu"
+                data-placeholder-en="Subject of your message"
+                placeholder="Mesajınızın konusu"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message" data-tr="Mesajınız" data-en="Your Message">Mesajınız</label>
+              <textarea
+                id="message"
+                rows="6"
+                data-placeholder-tr="Mesajınızı buraya yazın..."
+                data-placeholder-en="Write your message here..."
+                placeholder="Mesajınızı buraya yazın..."
+              ></textarea>
+            </div>
+
+            <p id="formMessage" class="form-message"></p>
+
+            <button
+              class="button primary-button submit-button"
+              type="submit"
+              data-tr="Mesajı Gönder"
+              data-en="Send Message"
+            >
+              Mesajı Gönder
+            </button>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Elhasan Sallat | BMG Web Sitesi Ödevi</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
